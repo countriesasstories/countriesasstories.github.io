@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://countriesasstories.github.io/sitemap.xml
